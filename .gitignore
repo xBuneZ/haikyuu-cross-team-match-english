@@ -1,0 +1,11 @@
+# never commit game data
+*.3ds
+*.cci
+*.cxi
+*.cia
+*.app
+output/
+luma/
+romfs/
+exefs/
+__pycache__/
